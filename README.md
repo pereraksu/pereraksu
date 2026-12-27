@@ -14,7 +14,7 @@
 
 ---
 
-## 01 / Professional Profile
+## Professional Profile
 
 I am a Computer Science graduate with a passion for building practical software solutions, intelligent systems, and meaningful digital experiences.
 
