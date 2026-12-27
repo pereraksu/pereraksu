@@ -35,3 +35,66 @@ University of Plymouth, United Kingdom | NSBM Green University, Sri Lanka
 - Clean Code & Modern Development Practices
 
 ---
+## Technical Expertise
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,cs,dart" />
+
+Python · JavaScript · C# · Dart · SQL
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
+
+React.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+
+Node.js · Express.js · FastAPI · REST APIs
+
+### Mobile Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
+
+Flutter · Dart
+
+</td>
+<td width="50%" valign="top">
+
+### Database Technologies
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase" />
+
+MongoDB · MySQL · SQL Server · Supabase
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,matlab" />
+
+NLP · DistilBERT · Explainable AI · Neural Networks
+
+### Data Engineering & Analytics
+
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+
+Big Data · Predictive Analytics · Data Analytics
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+Git · GitHub · VS Code · Postman
+
+</td>
+</tr>
+</table>
+
+---
