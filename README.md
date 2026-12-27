@@ -275,3 +275,23 @@ A full-stack application focused on property management, tenant records, and mai
 </div>
 
 ---
+
+## Beyond the Code
+
+I value continuous learning, collaboration, and thoughtful problem-solving. My goal is to develop reliable software solutions while exploring the intersection of software engineering, artificial intelligence, and data.
+
+I am open to graduate software engineering opportunities, collaborative projects, and professional development.
+
+<div align="center">
+
+### Let's Build Something Meaningful
+
+[LinkedIn](https://linkedin.com/in/sasini-uththara-b06508277) · [Email](mailto:sasiniuththara341@gmail.com)
+
+<br/>
+
+*Building with purpose. Learning with curiosity.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081222,100:0369A1&height=100&section=footer" width="100%" alt="" />
+
+</div>
