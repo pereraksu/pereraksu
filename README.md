@@ -225,3 +225,27 @@ A full-stack application focused on property management, tenant records, and mai
 </div>
 
 ---
+
+## GitHub Insights
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=pereraksu&show_icons=true&hide_border=true&bg_color=081222&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub Statistics" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereraksu&layout=compact&hide_border=true&bg_color=081222&title_color=38BDF8&text_color=CBD5E1" alt="Most Used Languages" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=pereraksu&hide_border=true&background=081222&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Contribution Streak" />
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pereraksu&bg_color=081222&color=CBD5E1&line=38BDF8&point=FFFFFF&area=true&area_color=0369A1&hide_border=true" alt="GitHub Contribution Activity Graph" />
+
+</div>
+
+---
